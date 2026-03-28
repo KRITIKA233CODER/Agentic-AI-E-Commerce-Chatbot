@@ -1,0 +1,11 @@
+.env
+.venv
+*.md
+db.sqlite3
+*.faiss
+*.log
+*.pk
+test_*.py
+debug_*.py
+*_test.py
+test_*.py
